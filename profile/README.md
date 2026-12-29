@@ -12,18 +12,18 @@ We design, build and run LLM applications, the cloud they run on, and the pipeli
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><h3>$12K a month</h3>saved on LLM costs for a finance company</td>
-    <td align="center" width="25%"><h3>40% fewer</h3>hallucinations in a SaaS support assistant</td>
-    <td align="center" width="25%"><h3>4× faster</h3>client onboarding in healthcare</td>
-    <td align="center" width="25%"><h3>5+ years</h3>with zero major outages on a healthcare platform</td>
+    <td align="center" valign="top" width="25%"><h3>$12K a month</h3>saved on LLM costs for a finance company</td>
+    <td align="center" valign="top" width="25%"><h3>40% fewer</h3>hallucinations in a SaaS support assistant</td>
+    <td align="center" valign="top" width="25%"><h3>4× faster</h3>client onboarding in healthcare</td>
+    <td align="center" valign="top" width="25%"><h3>5+ years</h3>with zero major outages on a healthcare platform</td>
   </tr>
 </table>
 
 ## About the company
 
-ThoughtExecution is an AI, cloud and product engineering company, founded in 2012. We work with start-ups and established companies in the US, UK, Europe and Australia, across SaaS, healthcare, finance, retail, consumer goods and manufacturing.
+ThoughtExecution is an AI, cloud and product engineering company, founded in 2012. We work with start-ups, Fortune 500s, and established companies in the US, UK, Europe and Australia, across SaaS, healthcare, finance, retail, consumer goods, and manufacturing.
 
-We began with web applications and custom software, then moved into SaaS products, cloud platforms and security. Today we turn thoughts into working AI. Starting from an idea or an existing application, we design the architecture, build it, deploy it securely and keep it running.
+We began with web applications and custom software, then moved into SaaS products, cloud platforms and security. Today we transform thoughts into working AI. Starting from an idea or an existing application, we design the architecture, build it, deploy it securely and keep it running.
 
 We start with what the business needs, before we pick a model or a cloud service. We raise risks early, keep clients close to every decision, and support what we build after go-live. Many of our client relationships have lasted for years.
 
@@ -67,10 +67,13 @@ Private and self-hosted models, GPU serving, RAG pipelines, observability and co
 ### Security and Compliance
 Scanning in every pipeline, least-privilege access, managed secrets, LLM guardrails and audit evidence that collects itself. [Explore Cloud Security and Compliance →](https://www.thoughtexecution.com/services/cloud-security-compliance)
 
+### AI Performance and Cost Optimization
+Faster answers and a smaller AI bill: spend, GPUs, models, agents and retrieval tuned, then tested to keep answers as good as before. [Explore AI Performance and Cost Optimization →](https://www.thoughtexecution.com/services/ai-performance-cost-optimization)
+
 ### SaaS
 From a first version to a multi-tenant product: sign-up, billing, AI features, SOC 2 readiness and room to scale. [Explore SaaS Development →](https://www.thoughtexecution.com/services/saas)
 
-We also do [cloud platform engineering](https://www.thoughtexecution.com/services/cloud-platform-engineering), [AI performance and cost optimization](https://www.thoughtexecution.com/services/ai-performance-cost-optimization) and [custom software](https://www.thoughtexecution.com/services/custom-software).
+We also do [cloud platform engineering](https://www.thoughtexecution.com/services/cloud-platform-engineering) and [custom software](https://www.thoughtexecution.com/services/custom-software).
 
 ## Achievements
 

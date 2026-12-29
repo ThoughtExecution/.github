@@ -7,6 +7,7 @@ ThoughtExecution is an AI, cloud and product engineering company. We design, bui
 - **AI Engineering:** LLM applications, RAG and AI agents
 - **AI Infrastructure:** private models, GPU serving and cost control
 - **Security and Compliance:** secure pipelines, guardrails and audit evidence
+- **AI Performance and Cost Optimization:** faster answers and a smaller AI bill
 - **SaaS:** from a first version to a multi-tenant product
 
 ## Find out more
