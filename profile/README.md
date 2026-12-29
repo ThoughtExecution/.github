@@ -233,7 +233,7 @@ Each case study shows the architecture and the measured results. Client names ar
 
 You get a straight answer on scope, timeline and cost, even if the answer is that you don't need us.
 
-[**15-minute call, chat or email**](https://www.thoughtexecution.com/contact) · [sales@thoughtexecution.com](mailto:sales@thoughtexecution.com) · [LinkedIn](https://www.linkedin.com/company/thoughtexecution-services-&-technologies-pvt-ltd-/)
+[**15-minute call, chat or email**](https://www.thoughtexecution.com/contact) · [sales@thoughtexecution.com](mailto:sales@thoughtexecution.com) · [LinkedIn](https://www.linkedin.com/company/thoughtexecution/)
 
 
 </div>
