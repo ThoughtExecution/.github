@@ -135,7 +135,7 @@ Live on our site, with no sales call needed.
 
 ## What happens after you contact us
 
-1. **We reply within 8–12 hours.** A person reads your message and answers it.
+1. **We reply within 4–8 hours.** A person reads your message and answers it.
 2. **A 15-minute call, a chat, or your requirements by email.** Pick whichever suits you. You tell us the problem, and we tell you honestly whether we can help.
 3. **A written scope.** You get a timeline and a fixed price. Larger projects start with a short paid discovery.
 
