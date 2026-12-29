@@ -1,12 +1,15 @@
 <div align="center">
 
-# ThoughtExecution
-
-### You bring the thought. We bring the execution.
+<a href="https://www.thoughtexecution.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThoughtExecution/.github/master/profile/assets/banner-dark.png">
+  <img src="https://raw.githubusercontent.com/ThoughtExecution/.github/master/profile/assets/banner-light.png" alt="ThoughtExecution. You bring the thought. We bring the execution." width="100%">
+</picture>
+</a>
 
 We design, build and run LLM applications, the cloud they run on, and the pipelines that keep them secure and within budget.
 
-[**Website**](https://www.thoughtexecution.com) · [**Case studies**](https://www.thoughtexecution.com/case-studies) · [**Pricing**](https://www.thoughtexecution.com/pricing) · [**AI Lab**](https://www.thoughtexecution.com/ai-lab) · [**Book a 30-minute call**](https://www.thoughtexecution.com/contact)
+[**Website**](https://www.thoughtexecution.com) · [**Case studies**](https://www.thoughtexecution.com/case-studies) · [**Pricing**](https://www.thoughtexecution.com/pricing) · [**AI Lab**](https://www.thoughtexecution.com/ai-lab) · [**15-minute call, chat or email**](https://www.thoughtexecution.com/contact)
 
 </div>
 
@@ -18,6 +21,10 @@ We design, build and run LLM applications, the cloud they run on, and the pipeli
     <td align="center" valign="top" width="25%"><h3>5+ years</h3>with zero major outages on a healthcare platform</td>
   </tr>
 </table>
+
+> "Their quote and delivery estimates were spot on and they remained unbelievably responsive for any support after the project was completed."
+>
+> **Oliver Bates**, Chief Technology Officer, Visible EP
 
 ## About the company
 
@@ -84,7 +91,29 @@ We also do [cloud platform engineering](https://www.thoughtexecution.com/service
 
 ## Open source projects
 
-Code you can read before you hire us.
+Code you can read before you hire us. This is the release gate of our Ground-Up AI Platform: a new version ships only if it passes.
+
+<div align="center">
+
+<a href="https://github.com/ThoughtExecution/ground-up-ai-platform">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThoughtExecution/.github/master/profile/assets/release-gate-dark.svg">
+  <img src="https://raw.githubusercontent.com/ThoughtExecution/.github/master/profile/assets/release-gate-light.svg" alt="Release gate of the Ground-Up AI Platform: 52 of 52 evals passed, 30 of 32 attacks stopped, $0.81 per 1,000 requests, team budgets enforced, human approval on, gate PASS" width="640">
+</picture>
+</a>
+
+</div>
+
+And this is what it protects. Select the picture to step through the live version.
+
+<p>
+<a href="https://www.thoughtexecution.com/ai-lab/architecture-walkthroughs/ground-up-ai-platform">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThoughtExecution/.github/master/profile/assets/ground-up-architecture-dark.png">
+  <img src="https://raw.githubusercontent.com/ThoughtExecution/.github/master/profile/assets/ground-up-architecture-light.png" alt="Architecture of the Ground-Up AI Platform: people and apps reach an AI agent and an LLM gateway inside a private AWS network; a person approves writes; models run on Amazon Bedrock or private GPUs" width="100%">
+</picture>
+</a>
+</p>
 
 | Project | What it shows |
 |---|---|
@@ -104,7 +133,20 @@ Live on our site, with no sales call needed.
 - [**AI Readiness Assessment**](https://www.thoughtexecution.com/ai-lab/readiness-assessment): 15 questions on your use case, data, platform, security and team
 - [**Architecture walkthroughs**](https://www.thoughtexecution.com/ai-lab/architecture-walkthroughs): step through systems we built, one component at a time
 
+## What happens after you contact us
+
+1. **We reply within 8–12 hours.** A person reads your message and answers it.
+2. **A 15-minute call, a chat, or your requirements by email.** Pick whichever suits you. You tell us the problem, and we tell you honestly whether we can help.
+3. **A written scope.** You get a timeline and a fixed price. Larger projects start with a short paid discovery.
+
+[**Tell us about your project →**](https://www.thoughtexecution.com/contact)
+
 ## How we work
+
+Discover, design, build, hand over, support. The people you first talk to are the people who do the work.
+
+<details>
+<summary><b>See the five steps</b></summary>
 
 1. **Discover.** Goals, constraints, risks and an estimate. We sign an NDA before the first technical call.
 2. **Design.** You approve the architecture, and its running costs, before we build.
@@ -112,9 +154,16 @@ Live on our site, with no sales call needed.
 4. **Hand over.** Code, Terraform and runbooks, plus a walkthrough with your team.
 5. **Support.** We stay available after go-live, for weeks or for years.
 
-The people you meet on the first call are the people who do the work. We work in your time zone when the work needs it, or overlap at least half of your working day. [More on how we work →](https://www.thoughtexecution.com/how-we-work)
+We work in your time zone when the work needs it, or overlap at least half of your working day. [More on how we work →](https://www.thoughtexecution.com/how-we-work)
+
+</details>
 
 ## Tech we work with
+
+AWS first, with Azure and Google Cloud when you already run there. Managed models where they fit, private ones where your data demands it.
+
+<details>
+<summary><b>See the full stack</b></summary>
 
 | | |
 |---|---|
@@ -126,9 +175,16 @@ The people you meet on the first call are the people who do the work. We work in
 
 [See where we used each one →](https://www.thoughtexecution.com/tech-stack)
 
+</details>
+
 ## Governance and compliance
 
-We have built and run client systems under **HIPAA · PCI DSS · SOC 1/2/3 · NIST · GDPR · CCPA · SEC** requirements. We build the controls and collect the evidence. Your auditor certifies.
+Client systems built and run under **HIPAA · PCI DSS · SOC 1/2/3 · NIST · GDPR · CCPA · SEC** requirements.
+
+<details>
+<summary><b>See our rules for AI systems and compliance</b></summary>
+
+We build the controls and collect the evidence. Your auditor certifies.
 
 Our rules for every AI system we build:
 
@@ -138,6 +194,8 @@ Our rules for every AI system we build:
 - **On the record.** Prompts, documents, tool calls and answers are logged, so any answer can be traced.
 
 We also help teams prepare for the EU AI Act. [Read our Responsible AI rules →](https://www.thoughtexecution.com/trust/responsible-ai)
+
+</details>
 
 ## Case studies
 
@@ -175,8 +233,7 @@ Each case study shows the architecture and the measured results. Client names ar
 
 You get a straight answer on scope, timeline and cost, even if the answer is that you don't need us.
 
-[**Book a 30-minute call**](https://www.thoughtexecution.com/contact) · [sales@thoughtexecution.com](mailto:sales@thoughtexecution.com) · [LinkedIn](https://www.linkedin.com/company/thoughtexecution-services-&-technologies-pvt-ltd-/)
+[**15-minute call, chat or email**](https://www.thoughtexecution.com/contact) · [sales@thoughtexecution.com](mailto:sales@thoughtexecution.com) · [LinkedIn](https://www.linkedin.com/company/thoughtexecution-services-&-technologies-pvt-ltd-/)
 
-We reply within 8–12 hours.
 
 </div>
